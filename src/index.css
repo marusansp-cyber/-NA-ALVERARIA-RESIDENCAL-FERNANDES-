@@ -1101,3 +1101,37 @@ footer a:focus-visible {
     text-align: center !important;
   }
 }
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 0.85rem !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 65vw;
+  }
+}
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 5.5rem) !important;
+  line-height: 1.1 !important;
+}
+.hero .eyebrow {
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.hero p.sub {
+  font-size: 1.15rem;
+  max-width: 600px;
+}
+
+@media (max-width: 480px) {
+  .hero-cta {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-cta .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
